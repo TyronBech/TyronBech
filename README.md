@@ -34,6 +34,7 @@ currently_working_on:
   - OwlLib (Library Management System)
   - Personal Portfolio
   - Laravel Fundamentals
+  - Project Axiom
 currently_learning:
   - Python
   - Modern Frontend Design
