@@ -29,17 +29,20 @@
 
 ```yaml
 name: Tyron Bechayda
-education: BS Information Technology
+education: BS Information Technology 🎓
 currently_working_on:
   - OwlLib (Library Management System)
   - Personal Portfolio
   - Laravel Fundamentals
   - Project Axiom
+  - Notion
+  - Vestro Enhancement
 currently_learning:
   - Python
-  - Modern Frontend Design
+  - Laravel Fundamentals
   - Data Analytics
   - Data Warehouse
+  - Penetration Testing
 ```
 
 ---
